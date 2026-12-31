@@ -1,0 +1,44 @@
+name: Build SOLBE zh IPA
+
+on:
+  push:
+    branches: ['zh-localization']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Select latest Xcode and check Metal
+        run: |
+          ls -d /Applications/Xcode*.app
+          latest=$(ls -d /Applications/Xcode_*.app 2>/dev/null | sort -V | tail -1)
+          if [ -n "$latest" ]; then sudo xcode-select -s "$latest/Contents/Developer"; fi
+          xcodebuild -version
+          if ! xcrun -sdk iphoneos metal --version; then
+            xcodebuild -downloadComponent MetalToolchain
+            xcrun -sdk iphoneos metal --version
+          fi
+
+      - name: Build ad hoc IPA
+        run: bash ios/Scripts/build_ipa.sh
+
+      - name: Verify and rename
+        run: |
+          mv ios/build/SOLBE.ipa SOLBE-zh.ipa
+          shasum -a 256 SOLBE-zh.ipa
+
+      - name: Publish IPA as draft release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="zh-build-${{ github.run_number }}"
+          gh release create "$tag" SOLBE-zh.ipa --draft --title "$tag" --notes "zh-Hans/zh-Hant localization build" --target "${{ github.sha }}"
