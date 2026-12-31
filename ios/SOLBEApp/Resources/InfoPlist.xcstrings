@@ -1,27 +1,93 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "CFBundleDisplayName" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "SOLBE" } },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "SOLBE" } }
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE"
+          }
+        }
       }
     },
-    "NSPhotoLibraryAddUsageDescription" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "SOLBE needs permission to save film-simulated photos to your Photo Library." } },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "フィルムシミュレーションした写真を写真ライブラリに保存するために使用します。" } }
+    "NSPhotoLibraryAddUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE needs permission to save film-simulated photos to your Photo Library."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フィルムシミュレーションした写真を写真ライブラリに保存するために使用します。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE 需要权限将胶片模拟后的照片保存到你的照片图库。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE 需要權限將底片模擬後的照片儲存到你的照片圖庫。"
+          }
+        }
       }
     },
-    "NSPhotoLibraryUsageDescription" : {
-      "extractionState" : "manual",
-      "localizations" : {
-        "en" : { "stringUnit" : { "state" : "translated", "value" : "SOLBE needs permission to import ProRAW DNGs and photos from your Photo Library." } },
-        "ja" : { "stringUnit" : { "state" : "translated", "value" : "写真ライブラリから ProRAW（DNG）や写真を読み込むために使用します。" } }
+    "NSPhotoLibraryUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE needs permission to import ProRAW DNGs and photos from your Photo Library."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写真ライブラリから ProRAW（DNG）や写真を読み込むために使用します。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE 需要权限从你的照片图库导入 ProRAW DNG 和照片。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE 需要權限從你的照片圖庫匯入 ProRAW DNG 和照片。"
+          }
+        }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }
